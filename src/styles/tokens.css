@@ -1,0 +1,61 @@
+:root {
+  /* Colour: light theme (default) */
+  --color-bg: #f2ece0;
+  --color-bg-alt: #e8e0d0;
+  --color-ink: #151513;
+  --color-ink-muted: #5f5b52;
+  --color-forest: #1f3a2d;
+  --color-accent: #b0532b;
+  --color-line: rgb(21 21 19 / 0.15);
+
+  /* Typography */
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-body: 'Geist Variable', system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.85rem + 0.15vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --text-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-xl: clamp(1.75rem, 1.3rem + 2vw, 3rem);
+  --text-display: clamp(3.5rem, 1.5rem + 9vw, 11rem);
+
+  /* Layout */
+  --page-max: 90rem;
+  --page-gutter: clamp(1.25rem, 4vw, 3rem);
+  --space-xs: 0.5rem;
+
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.85rem + 0.15vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --text-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-xl: clamp(1.75rem, 1.3rem + 2vw, 3rem);
+  --text-display: clamp(3.5rem, 1.5rem + 9vw, 11rem);
+
+  /* Layout */
+  --page-max: 90rem;
+  --page-gutter: clamp(1.25rem, 4vw, 3rem);
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: clamp(6rem, 12vw, 10rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-base: 400ms;
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --color-bg: #121411;
+  --color-bg-alt: #18201b;
+  --color-ink: #eee7da;
+  --color-ink-muted: #a39c8e;
+  --color-forest: #24402f;
+  --color-accent: #d2784c;
+  --color-line: rgb(238 231 218 / 0.14);
+
+  color-scheme: dark;
+}
