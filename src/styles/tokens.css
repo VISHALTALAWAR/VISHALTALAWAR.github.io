@@ -5,25 +5,13 @@
   --color-ink: #151513;
   --color-ink-muted: #5f5b52;
   --color-forest: #1f3a2d;
-  --color-accent: #b0532b;
+  --color-accent: #a04a26;
   --color-line: rgb(21 21 19 / 0.15);
 
   /* Typography */
   --font-display: 'Fraunces Variable', Georgia, serif;
   --font-body: 'Geist Variable', system-ui, sans-serif;
   --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
-
-  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
-  --text-sm: clamp(0.875rem, 0.85rem + 0.15vw, 0.9375rem);
-  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
-  --text-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
-  --text-xl: clamp(1.75rem, 1.3rem + 2vw, 3rem);
-  --text-display: clamp(3.5rem, 1.5rem + 9vw, 11rem);
-
-  /* Layout */
-  --page-max: 90rem;
-  --page-gutter: clamp(1.25rem, 4vw, 3rem);
-  --space-xs: 0.5rem;
 
   --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
   --text-sm: clamp(0.875rem, 0.85rem + 0.15vw, 0.9375rem);
