@@ -322,7 +322,7 @@
   position: relative;
   isolation: isolate;
   padding: 1.1em 1.9em;
-  color: var(--color-ink);
+  color: #151513;
   transition: translate var(--duration-base) var(--ease-out);
 }
 
