@@ -1,10 +1,14 @@
+import SiteHeader from './components/SiteHeader/SiteHeader';
 import Hero from './sections/Hero/Hero';
 
 function App() {
   return (
-    <main>
-      <Hero />
-    </main>
+    <>
+      <SiteHeader />
+      <main>
+        <Hero />
+      </main>
+    </>
   );
 }
 
