@@ -33,6 +33,10 @@
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --duration-base: 400ms;
 
+  --color-orange: #d95b16;   /* decorative orange: handwritten name, brushes, primary button */
+  --color-paper: #f6e6d6;    /* warmer peach-cream paper: badge, cards */
+  --color-charcoal: #1f1e1c; /* dark paper scraps, Contact section */
+  --font-script: 'Marck Script', cursive;
   color-scheme: light;
 }
 
@@ -45,5 +49,8 @@
   --color-accent: #d2784c;
   --color-line: rgb(238 231 218 / 0.14);
 
+  --color-orange: #e8763a;
+  --color-paper: #241f1a;
+  --color-charcoal: #0c0d0c;
   color-scheme: dark;
 }
